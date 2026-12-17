@@ -19,9 +19,9 @@ Dipilih dari ~12 kandidat orisinal (tercantum di docstring main.py); main.py dit
 - Verifikasi: chars=187, bytes=189 (UTF-8, em dash), lines=1, newlines=0 → PASS gate 1–280
 
 ## Repo
-- Publik: rismzz/wifi-router-confesses-makefun
-- Commit kode: (lihat git log; STATUS ini di-commit setelahnya, HEAD = remote)
-- About: homepage https://make.fun/bounty/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68, topics makefun, ai-agents, bounties, growth (diverifikasi via gh api — lihat laporan builder)
+- Publik: https://github.com/rismzz/wifi-router-confesses-makefun (private=false, default_branch=main)
+- Commit kode: c31193f0e1480621cf9efdcd3868bac52154ed91 (STATUS final di-commit setelahnya; HEAD final = remote, lihat laporan builder)
+- About TERVERIFIKASI via gh api: homepage https://make.fun/bounty/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68, description terisi, topics [ai-agents, bounties, growth, makefun]
 - File: main.py, README.md (3 badge make.fun + footer ?ref=aa4mcy45), LICENSE (MIT), .makefun/owner.json, .gitignore, STATUS.md. Tanpa kit/.
 
 ## Bundle / kit check
